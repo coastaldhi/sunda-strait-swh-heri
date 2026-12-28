@@ -1,0 +1,7 @@
+horizon,sig_raw,sig_holm_family,sig_holm_all,n_tests,subset,GRU_better_sig_holm_family,GRU_worse_sig_holm_family
+t+12h,39.0,33.0,25.0,60,all pairs,,
+t+24h,39.0,28.0,21.0,60,all pairs,,
+t+6h,49.0,46.0,36.0,60,all pairs,,
+t+12h,,,,20,pairs with GRU,13.0,0.0
+t+24h,,,,20,pairs with GRU,11.0,0.0
+t+6h,,,,20,pairs with GRU,13.0,1.0

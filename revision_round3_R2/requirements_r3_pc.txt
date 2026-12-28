@@ -1,0 +1,7 @@
+# [R3-R2] Package versions of the run that produced the numbers in paper_english_v7b (Aldhi's PC, 13 Dec 2026).
+# Install: .\.venv\Scripts\python.exe -m pip install -r revision_round3_R2\requirements_r3_pc.txt
+# Other versions give the same results except r3_04 (direct classifiers), where F1 can differ by about 0.01.
+xgboost==3.2.0
+scikit-learn==1.9.0
+pandas==3.0.3
+numpy==1.26.4

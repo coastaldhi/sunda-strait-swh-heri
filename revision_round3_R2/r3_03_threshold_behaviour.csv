@@ -1,0 +1,13 @@
+case,HERI,category
+"direction term alone (SWH=0, Fd=1)",0.3,SAFE (< 0.382)
+"SWH=2.49 m, MWP=4.0 s, Fd=0",0.423,CAUTION; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=4.0 s, Fd=1",0.723,DANGEROUS; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=5.5 s, Fd=0",0.697,DANGEROUS; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=5.5 s, Fd=1",0.997,VERY DANGEROUS; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=7.0 s, Fd=0",0.423,CAUTION; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=7.0 s, Fd=1",0.723,DANGEROUS; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=8.0 s, Fd=0",0.258,SAFE; at SWH=2.51 m -> VERY DANGEROUS (override)
+"SWH=2.49 m, MWP=8.0 s, Fd=1",0.558,DANGEROUS; at SWH=2.51 m -> VERY DANGEROUS (override)
+"hours with SWH > 2.5 m at P1, 2010-2024",0.0,override by SWH
+"hours with WS10 > 21 kn at P1, 2010-2024",223.0,override by wind (0.17% of hours)
+hours VERY DANGEROUS only through override (HERI < 0.727),132.0,jump to VD

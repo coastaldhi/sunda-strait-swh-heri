@@ -1,0 +1,7 @@
+form,threshold,pct_hours_flag,calibration_det,calibration_p_chance,calibration_min_margin,other_det,other_p_chance,other_min_margin,missed,pct_days_DecJan,pct_days_MayOct
+"additive (paper), fixed 0.50",0.5,8.0,6/6,0.0013,0.052,7/7,0.001,0.09,-,44.7,2.2
+"additive (paper), matched",0.5,8.0,6/6,0.0013,0.052,7/7,0.001,0.09,-,44.7,2.2
+"mult a=0.3, matched",0.293,8.0,6/6,0.0013,0.068,7/7,0.0011,0.121,-,44.4,3.3
+"mult a=0.5, matched",0.3,8.0,6/6,0.001,0.061,7/7,0.00089,0.114,-,43.9,5.4
+"mult a=0.7, matched",0.309,8.0,6/6,0.00076,0.053,7/7,0.00074,0.106,-,42.4,7.2
+"gate (+-90 deg), matched",0.321,8.0,6/6,0.00064,0.042,7/7,0.00058,0.094,-,40.3,9.9

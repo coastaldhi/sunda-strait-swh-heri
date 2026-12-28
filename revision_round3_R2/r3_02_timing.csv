@@ -1,0 +1,37 @@
+rule,persistence,window,set,detected,mean_window_days,mean_base_rate,p_all_by_chance
+HERI,any hour,W_orig (reported dates),calibration,6/6,1.67,0.35,0.0013
+HERI,any hour,W_orig (reported dates),other,7/7,1.86,0.408,0.001
+HERI,any hour,W_orig (reported dates),all,13/13,1.77,0.381,1.3e-06
+HERI,any hour,"W_day1 (first reported day, 24 h)",calibration,6/6,1.0,0.301,0.0005
+HERI,any hour,"W_day1 (first reported day, 24 h)",other,6/7,1.0,0.353,0.00045
+HERI,any hour,"W_day1 (first reported day, 24 h)",all,12/13,1.0,0.329,2.3e-07
+HERI,any hour,"W_pm1 (reported dates +-1 day, near-hit)",calibration,6/6,3.67,0.459,0.0072
+HERI,any hour,"W_pm1 (reported dates +-1 day, near-hit)",other,7/7,3.86,0.517,0.0069
+HERI,any hour,"W_pm1 (reported dates +-1 day, near-hit)",all,13/13,3.77,0.49,5e-05
+HERI,>= 2 consecutive h,W_orig (reported dates),calibration,6/6,1.67,0.348,0.0012
+HERI,>= 2 consecutive h,W_orig (reported dates),other,7/7,1.86,0.407,0.001
+HERI,>= 2 consecutive h,W_orig (reported dates),all,13/13,1.77,0.379,1.2e-06
+HERI,>= 2 consecutive h,"W_day1 (first reported day, 24 h)",calibration,6/6,1.0,0.299,0.00047
+HERI,>= 2 consecutive h,"W_day1 (first reported day, 24 h)",other,6/7,1.0,0.352,0.00044
+HERI,>= 2 consecutive h,"W_day1 (first reported day, 24 h)",all,12/13,1.0,0.328,2.1e-07
+HERI,>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",calibration,6/6,3.67,0.454,0.0066
+HERI,>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",other,7/7,3.86,0.515,0.0067
+HERI,>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",all,13/13,3.77,0.487,4.4e-05
+SWH>P95 (1.23 m),any hour,W_orig (reported dates),calibration,5/6,1.67,0.153,6.5e-06
+SWH>P95 (1.23 m),any hour,W_orig (reported dates),other,7/7,1.86,0.184,2.5e-06
+SWH>P95 (1.23 m),any hour,W_orig (reported dates),all,12/13,1.77,0.169,1.6e-11
+SWH>P95 (1.23 m),any hour,"W_day1 (first reported day, 24 h)",calibration,4/6,1.0,0.131,2.8e-06
+SWH>P95 (1.23 m),any hour,"W_day1 (first reported day, 24 h)",other,6/7,1.0,0.152,9.3e-07
+SWH>P95 (1.23 m),any hour,"W_day1 (first reported day, 24 h)",all,10/13,1.0,0.142,2.6e-12
+SWH>P95 (1.23 m),any hour,"W_pm1 (reported dates +-1 day, near-hit)",calibration,5/6,3.67,0.222,7.8e-05
+SWH>P95 (1.23 m),any hour,"W_pm1 (reported dates +-1 day, near-hit)",other,7/7,3.86,0.257,4.1e-05
+SWH>P95 (1.23 m),any hour,"W_pm1 (reported dates +-1 day, near-hit)",all,12/13,3.77,0.241,3.2e-09
+SWH>P95 (1.23 m),>= 2 consecutive h,W_orig (reported dates),calibration,5/6,1.67,0.146,4.9e-06
+SWH>P95 (1.23 m),>= 2 consecutive h,W_orig (reported dates),other,7/7,1.86,0.177,1.9e-06
+SWH>P95 (1.23 m),>= 2 consecutive h,W_orig (reported dates),all,12/13,1.77,0.163,9.3e-12
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_day1 (first reported day, 24 h)",calibration,4/6,1.0,0.127,2.2e-06
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_day1 (first reported day, 24 h)",other,6/7,1.0,0.148,7.5e-07
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_day1 (first reported day, 24 h)",all,10/13,1.0,0.138,1.7e-12
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",calibration,5/6,3.67,0.21,5.4e-05
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",other,7/7,3.86,0.245,2.9e-05
+SWH>P95 (1.23 m),>= 2 consecutive h,"W_pm1 (reported dates +-1 day, near-hit)",all,12/13,3.77,0.229,1.5e-09
